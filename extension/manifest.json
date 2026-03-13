@@ -1,0 +1,15 @@
+{
+  "manifest_version": 3,
+  "name": "AI Stress Predictor",
+  "version": "1.0",
+  "description": "Predict stress based on screen and sleep habits using Machine Learning.",
+  "action": {
+    "default_popup": "popup.html"
+  },
+  "permissions": [
+    "storage"
+  ],
+  "host_permissions": [
+    "http://127.0.0.1:5000/*"
+  ]
+}
